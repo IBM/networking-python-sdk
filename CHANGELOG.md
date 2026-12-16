@@ -1,3 +1,10 @@
+# [0.38.0](https://github.com/IBM/networking-python-sdk/compare/v0.37.0...v0.38.0) (2026-12-16)
+
+
+### Features
+
+* **dnssvcsv1:** add clear custom resolver cache feature ([#242](https://github.com/IBM/networking-python-sdk/issues/242)) ([2f954ef](https://github.com/IBM/networking-python-sdk/commit/2f954ef8488851aaba467b03a71dec8213ef1e40))
+
 # [0.37.0](https://github.com/IBM/networking-python-sdk/compare/v0.36.1...v0.37.0) (2026-10-27)
 
 
